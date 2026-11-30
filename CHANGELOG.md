@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Gemini speech now defaults to `gemini-3.8-flash-lite-tts` across the CLI,
+  library, and bundled storytelling preset. Both it and
+  `gemini-3.8-flash-tts` use stateless Google Interactions requests and keep
+  WAV output. Explicit legacy models still use the previous API until Google
+  retires them; update those pins before December 18, 2026.
+
 ## [0.7.0] - 2026-11-20
 
 - **OpenAI SDK 3 support** — OpenAI speech uses the SDK’s native HTTP transport

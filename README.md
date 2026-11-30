@@ -1205,8 +1205,11 @@ isolated and reported as diagnostics instead of preventing built-ins from loadin
 - **Output Formats**: wav
 - **API key**: `gemini_api_key` in config, or one of `GEMINI_API_KEY` /
   `GOOGLE_API_KEY` env vars. Get a free key at
-  <https://aistudio.google.com/apikey>. (TTS models are currently in preview;
-  rate limits and pricing follow the Gemini API tiers.)
+  <https://aistudio.google.com/apikey>. Rate limits and pricing follow the
+  Gemini API tiers.
+- **Migration**: Update explicit `--model`, config, or library selections using
+  Gemini 2.5 Preview TTS or Gemini 3.1 Flash TTS Preview before Google’s
+  [December 18, 2026 shutdown](https://ai.google.dev/gemini-api/docs/deprecations).
 
 ## Cache Locations
 
